@@ -1,0 +1,7 @@
+services:
+  order-api:
+    build:
+      context: .
+    image: ensono-java-pr-review-assessment:local
+    ports:
+      - "8080:8080"
